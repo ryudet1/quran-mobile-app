@@ -1,0 +1,34 @@
+{
+  "appId": "io.github.ryudet1.quran",
+  "appName": "القرآن الكريم",
+  "webDir": "www",
+  "server": {
+    "url": "https://ryudet1.github.io/quran/",
+    "cleartext": false,
+    "errorPath": "offline.html"
+  },
+  "android": {
+    "backgroundColor": "#11181c",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "backgroundColor": "#11181c",
+    "contentInset": "automatic",
+    "allowsLinkPreview": false,
+    "scrollEnabled": true
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#11181c",
+      "overlaysWebView": false
+    },
+    "SplashScreen": {
+      "launchShowDuration": 700,
+      "backgroundColor": "#11181c",
+      "showSpinner": false
+    }
+  }
+}
