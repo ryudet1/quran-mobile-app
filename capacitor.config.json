@@ -3,7 +3,7 @@
   "appName": "القرآن الكريم",
   "webDir": "www",
   "server": {
-    "url": "https://ryudet1.github.io/quran/",
+    "url": "https://ryudet1.github.io/Alquran/",
     "cleartext": false,
     "errorPath": "offline.html"
   },
